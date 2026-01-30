@@ -1,0 +1,16 @@
+@use '../../styles/globals';
+
+
+.genreSelect {
+
+  ul {
+
+    li {
+      gap: 10px;
+      cursor: pointer;
+      &:hover{
+          color: globals.$orange;
+        }
+    }
+  }
+}

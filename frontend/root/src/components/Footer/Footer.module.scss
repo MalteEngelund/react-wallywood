@@ -1,0 +1,33 @@
+@use '../../styles/globals';
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+  margin: 40px 0;
+  padding: 40px 0;
+  border-top: 2px solid globals.$orange;
+
+    div:first-of-type {
+      display: flex;
+      justify-content: space-between;
+
+      
+    }
+    div:last-of-type {
+      display: flex;
+      justify-content: end;
+      gap: 10px;
+      margin-right: 20px;
+    }
+}
+
+.footerIcon {
+  height: 28px;
+  width: 28px;
+  filter: contrast(0.1);
+
+  &:hover {
+    
+    }
+}

@@ -1,0 +1,8 @@
+@use '../../styles/globals';
+
+.titleStyle {
+  font-weight: 600;
+  font-size: 32px;
+  color: globals.$orange;
+  margin: 20px 0;
+}
