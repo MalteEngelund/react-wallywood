@@ -1,0 +1,15 @@
+@use '../../styles/globals';
+
+.submitButton {
+      background-color: globals.$light-brown;
+      width: fit-content;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 200ms;
+
+      &:hover {
+      background-color: globals.$orange;
+      }
+    }

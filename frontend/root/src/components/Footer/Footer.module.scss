@@ -12,6 +12,13 @@
       display: flex;
       justify-content: space-between;
 
+      ul {
+
+        h3 {
+          color: globals.$orange;
+        }
+      };
+
       
     }
     div:last-of-type {

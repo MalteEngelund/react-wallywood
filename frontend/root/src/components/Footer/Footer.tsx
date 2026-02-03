@@ -21,10 +21,10 @@ export function Footer() {
         </ul>
       </div>
       <div>
-        <img src={pinterestIcon} alt="pinterestIcon" className={style.footerIcon}/>
-        <img src={instagramIcon} alt="instagramIcon" className={style.footerIcon} />
-        <img src={facebookIcon} alt="facebookIcon" className={style.footerIcon} />
-        <img src={twitterIcon} alt="twitterIcon" className={style.footerIcon} />
+        <a href="#"><img src={pinterestIcon} alt="pinterestIcon" className={style.footerIcon}/></a>
+        <a href="#"><img src={instagramIcon} alt="instagramIcon" className={style.footerIcon} /></a>
+        <a href="#"><img src={facebookIcon} alt="facebookIcon" className={style.footerIcon} /></a>
+        <a href="#"><img src={twitterIcon} alt="twitterIcon" className={style.footerIcon} /></a>
       </div>
     </footer>
   )

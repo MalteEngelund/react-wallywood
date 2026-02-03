@@ -1,0 +1,8 @@
+.messageFormContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  form {
+    grid-column: 1 / 2;
+  }
+}

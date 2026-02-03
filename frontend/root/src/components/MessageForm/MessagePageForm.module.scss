@@ -1,0 +1,37 @@
+@use '../../styles/globals';
+
+.messageForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+    input {
+      padding: 10px;
+      border: none;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+      &:focus {
+        outline: 2px solid globals.$orange;
+      }
+    }
+    textarea {
+      resize: none;
+      height: 200px;
+      &:focus {
+        outline: 2px solid globals.$orange;
+      }
+    }
+    button{
+      background-color: globals.$light-brown;
+      width: fit-content;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 200ms;
+
+      &:hover {
+      background-color: globals.$orange;
+      }
+    }
+
+}

@@ -1,0 +1,9 @@
+.figureStyle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+
+  figcaption {
+    grid-column: 1 / 3;
+  }
+}
